@@ -1,5 +1,3 @@
-# Samples
-
 Those samples are largely inspired by this page:
 > http://cairographics.org/samples/
 
