@@ -1,5 +1,3 @@
-## Getting Started
-
 Draw2d Hello World, initialize a graphic context and save the to a png file.
 
 
