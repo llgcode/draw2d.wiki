@@ -1,6 +1,6 @@
 ## Getting Started
 
-Draw2d Hello World, initialize a graphic context on a image and save it in apng file.
+Draw2d Hello World, initialize a graphic context on an image and save it in a png file.
 
 
 ```go
